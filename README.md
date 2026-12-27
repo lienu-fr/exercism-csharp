@@ -1,4 +1,4 @@
-# Exercism – C#
+# Exercism (C#)
 
 Mes solutions aux exercices de la track C# d'[Exercism](https://exercism.org/tracks/csharp), réalisées pour apprendre le langage en plus de mon BTS SIO. Chaque solution est écrite par moi.
 
